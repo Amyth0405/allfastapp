@@ -1,19 +1,19 @@
 import type { Metadata, Viewport } from "next";
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://jobsolution.com"),
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://AllFastApp.com"),
   title: {
-    default: "JobSolution | Find Your Dream Job & Build Your Career",
-    template: "%s | JobSolution",
+    default: "AllFastApp | Find Your Dream Job & Build Your Career",
+    template: "%s | AllFastApp",
   },
   description: "India's leading job portal connecting talented professionals with top companies. Search thousands of jobs, get career advice, and find your perfect role today.",
   keywords: [
     "jobs", "career", "job search", "employment", "job portal", 
     "career platform", "job openings", "hiring", "recruitment", "India jobs"
   ],
-  authors: [{ name: "JobSolution Team" }],
-  creator: "JobSolution",
-  publisher: "JobSolution",
+  authors: [{ name: "AllFastApp Team" }],
+  creator: "AllFastApp",
+  publisher: "AllFastApp",
   formatDetection: {
     email: false,
     address: false,
@@ -33,32 +33,32 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_IN",
-    url: "https://jobsolution.com",
-    siteName: "JobSolution",
-    title: "JobSolution | Find Your Dream Job",
+    url: "https://AllFastApp.com",
+    siteName: "AllFastApp",
+    title: "AllFastApp | Find Your Dream Job",
     description: "India's leading job portal connecting talented professionals with top companies.",
     images: [
       {
         url: "/og-image.jpg",
         width: 1200,
         height: 630,
-        alt: "JobSolution - Find Your Dream Job",
+        alt: "AllFastApp - Find Your Dream Job",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "JobSolution | Find Your Dream Job",
+    title: "AllFastApp | Find Your Dream Job",
     description: "India's leading job portal connecting talented professionals with top companies.",
     images: ["/twitter-image.jpg"],
-    creator: "@jobsolution",
-    site: "@jobsolution",
+    creator: "@AllFastApp",
+    site: "@AllFastApp",
   },
   alternates: {
-    canonical: "https://jobsolution.com",
+    canonical: "https://AllFastApp.com",
     languages: {
-      "en-US": "https://jobsolution.com/en",
-      "hi-IN": "https://jobsolution.com/hi",
+      "en-US": "https://AllFastApp.com/en",
+      "hi-IN": "https://AllFastApp.com/hi",
     },
   },
   category: "jobs",
